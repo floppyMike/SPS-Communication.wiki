@@ -21,3 +21,17 @@ sudo mv linux_ARM/libnodave.so /usr/local/lib
 3. Done
 
 # Building the binaries
+## Linux
+1. Clone this project.
+```
+git clone --recursive https://github.com/floppyMike/SPS-Communication.git
+```
+2. Compile and install the libnodave binaries.
+```
+sudo cd SPS-Communication/libnodave && make && make install
+```
+3. Compile the project.
+```
+sudo cd ../linux_ARM && make
+```
+4. Done.
