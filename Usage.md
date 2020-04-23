@@ -35,5 +35,5 @@ DWORD    ; Contains a value between 0 and 4294967295.
 CHAR     ; Contains a value between -128 and 127.
 INT      ; Contains a value between -32768 and 32767.
 DINT     ; Contains a value between -2147483648 and 2147483647.
-FLOAT    ; Contains a value between -3.4E38 and 3.4E38 (7 digits).
+REAL     ; Contains a value between -3.4E38 and 3.4E38 (7 digits).
 ```
