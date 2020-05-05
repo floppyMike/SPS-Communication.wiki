@@ -1,3 +1,39 @@
+# v0.2 and onwards
+## Installing the binaries directly
+### Linux
+It is required to compile the binaries. Follow this [section](https://github.com/floppyMike/SPS-Communication/wiki/Installation#Compiling-the-sources) for a step by step guide.
+### Win32
+Download and extract the files from [here](https://github.com/floppyMike/SPS-Communication/releases) to your desired location and run the executable from the command line.
+## Compiling the sources
+### Linux
+Make sure you have gcc version 8.3.0 or above, cmake and git installed.
+1. Download the latest [libnodave repo](https://sourceforge.net/projects/libnodave/) and install it.
+2. Clone the latest repo or download a [released repo](https://github.com/floppyMike/SPS-Communication/releases).
+```
+git clone https://github.com/floppyMike/SPS-Communication.git
+```
+3. Create a build directory inside the repo.
+```
+cd SPS-Communication && mkdir build && cd build
+```
+4. Generate the build files and build it.
+```
+cmake .. && make
+```
+5. If everything is done correctly it should result in a valid binary. If not then please search the [Know Issues](https://github.com/floppyMike/SPS-Communication/wiki/Known-Issues) section for your issue and if you were unsuccessful in finding it then please feel free to ask [here](https://github.com/floppyMike/SPS-Communication/issues).
+### Windows
+Cmake will generate a visual studio solution here so make sure you have visual studio installed.
+1. Clone the latest repo or download a [released repo](https://github.com/floppyMike/SPS-Communication/releases).
+```
+git clone https://github.com/floppyMike/SPS-Communication.git
+```
+2. Create a build directory inside the repo.
+3. Generate the build files and build it.
+```
+cmake -A Win32 ..
+```
+4. Open the generated solution inside the build file using visual studio.
+
 # v0.1
 ## Installing the binaries directly
 ### Linux ARM
@@ -36,38 +72,3 @@ sudo cd SPS-Communication/libnodave && make && make install
 sudo cd ../linux_ARM && make
 ```
 4. Done.
-# v0.2 and onwards
-## Installing the binaries directly
-### Linux
-It is required to compile the binaries. Follow this [section](https://github.com/floppyMike/SPS-Communication/wiki/Installation#Compiling-the-sources) for a step by step guide.
-### Win32
-Download and extract the files from [here](https://github.com/floppyMike/SPS-Communication/releases) to your desired location and run the executable from the command line.
-## Compiling the sources
-### Linux
-Make sure you have gcc version 8.3.0 or above, cmake and git installed.
-1. Download the latest [libnodave repo](https://sourceforge.net/projects/libnodave/) and install it.
-2. Clone the latest repo or download a [released repo](https://github.com/floppyMike/SPS-Communication/releases).
-```
-git clone https://github.com/floppyMike/SPS-Communication.git
-```
-3. Create a build directory inside the repo.
-```
-cd SPS-Communication && mkdir build && cd build
-```
-4. Generate the build files and build it.
-```
-cmake .. && make
-```
-5. If everything is done correctly it should result in a valid binary. If not then please search the [Know Issues](https://github.com/floppyMike/SPS-Communication/wiki/Known-Issues) section for your issue and if you were unsuccessful in finding it then please feel free to ask [here](https://github.com/floppyMike/SPS-Communication/issues).
-### Windows
-Cmake will generate a visual studio solution here so make sure you have visual studio installed.
-1. Clone the latest repo or download a [released repo](https://github.com/floppyMike/SPS-Communication/releases).
-```
-git clone https://github.com/floppyMike/SPS-Communication.git
-```
-2. Create a build directory inside the repo.
-3. Generate the build files and build it.
-```
-cmake -A Win32 ..
-```
-4. Open the generated solution inside the build file using visual studio.
