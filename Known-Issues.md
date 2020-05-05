@@ -1,3 +1,6 @@
 # g++ version not 8.3.0 or higher
-1. Follow this [tutorial](https://solarianprogrammer.com/2017/12/08/raspberry-pi-raspbian-install-gcc-compile-cpp-17-programs/) to install a build of g++-9.1.
-2. Follow the compilation section of this tutorial.
+1. Check if your distro is up to date.
+```
+sudo apt update && sudo apt upgrade
+```
+2. If the above doesn't work then you should upgrade the distro. In Debian this can be achieved by changing the apt source in `/etc/apt/sources.list.d` to include the Debian Buster release. Then you should run the above again.
