@@ -7,7 +7,7 @@ To use the program you must fill out these command-line parameters.
 * SPS_Port: The port on which the connection to the SPS sits.
 * Host: The host-name or IPv4 address of the ProjectSpyder server.
 
-# Configuring the variables.
+# Configuring the variables
 Variable are configured using the interpret.txt file. <br>
 **interpret.txt must adhere to the unix EOL**
 ## Syntax of interpret.txt
