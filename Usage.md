@@ -1,7 +1,7 @@
 # Basic usage
 To use the program you must fill out these command-line parameters.
 ```
-./SPS_Com SPS_IP SPS_Port Host
+./SPSCom SPS_IP SPS_Port Host
 ```
 * SPS_IP: The host name or ip of the SPS.
 * SPS_Port: The port on which the connection to the SPS sits.
