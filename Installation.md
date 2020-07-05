@@ -33,7 +33,7 @@ git clone https://github.com/floppyMike/SPS-Communication.git
 cmake -A Win32 ..
 ```
 4. Open the generated solution inside the build file using visual studio.
-5. Be sure to include the `libnodave.dll` into the generated project directory.
+5. Be sure to include the `libnodave.dll` file which is located in `win32` into the generated project directory.
 
 # v0.2
 ## Installing the binaries directly
