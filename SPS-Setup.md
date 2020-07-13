@@ -27,6 +27,8 @@ mreal:REAL
 
 # Adding the DB's
 Add two GlobalDB's to your SPS, one for the constant variables and one for the mutable variables.  
+If you use a S7 1200 or S7 1500 SPS, make sure that the `optimized block access` is deactivated in the settings of the DB's.
+![Screenshot of the settings of an example db in the TIA portal](https://github.com/floppyMike/SPS-Communication/blob/master/files-for-the-wiki/db-settings.png)  
 Add the variables from the interpret.txt file to the DB's. They must have the same order as in the interpret.txt file. In addition, you must take into account special features regarding the size and address of the variables.
 
 ## Variable representation in the SPS
@@ -41,6 +43,10 @@ The variables in this example are located right.
 * Up to 8 `BOOL` variables are stored in one byte.
 * 1 byte variables (`BYTE` and `CHAR`) are stored in one byte. The Memory Address is an integer (odd or even).
 * 2 or more byte variables have a Memory Address that is always even. If the next free address is odd, it is omitted. (like the address 9, between the `CHAR` and the `INT` in the picture above).  
+
+# Settings for the SPS (S7 1200 and S7 1500 only)
+If you use a S7 1200 or S7 1500 SPS, make sure that the Protection of the SPS is set to `full access` in the SPS-settings and that `Permit access with PUT/GET communication from remote partner` is checked.
+![Screenshot of the settings of an example db in the TIA portal](https://github.com/floppyMike/SPS-Communication/blob/master/files-for-the-wiki/plc-settings.png)  
 
 # Starting the Interface
 You need to provide the Port and the Host of the SPS as [command-line parameters](https://github.com/floppyMike/SPS-Communication/wiki/Usage#basic-usage)  
