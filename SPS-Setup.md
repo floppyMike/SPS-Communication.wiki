@@ -25,11 +25,11 @@ mdint:DINT
 mreal:REAL
 ```
 
-# Adding the DB's
-Add two GlobalDB's to your SPS, one for the constant variables and one for the mutable variables.  
-If you use a S7 1200 or S7 1500 SPS, make sure that the `optimized block access` is deactivated in the settings of the DB's.
+# Adding the DBs
+Add two GlobalDBs to your SPS, one for the constant variables and one for the mutable variables.  
+If you use a S7 1200 or S7 1500 SPS, make sure that the `optimized block access` is deactivated in the settings of the DBs.
 ![Screenshot of the settings of an example db in the TIA portal](https://github.com/floppyMike/SPS-Communication/blob/master/files-for-the-wiki/db-settings.png)  
-Add the variables from the interpret.txt file to the DB's. They must have the same order as in the interpret.txt file. In addition, you must take into account special features regarding the size and address of the variables.
+Add the variables from the interpret.txt file to the DBs. They must have the same order as in the interpret.txt file. In addition, you must take into account special features regarding the size and address of the variables.
 
 ## Variable representation in the SPS
 This interface can only read bytes at a specific location from the SPS. It can't figure out what the size or position of a specific variable in the memory is. To solve this problem, the variables are specified in the interpret.txt file. The interface calculates the size of a variable from its type and the position of the variable from the types of the previous ones.  
@@ -45,7 +45,7 @@ The variables in this example are located right.
 * 2 or more byte variables have a Memory Address that is always even. If the next free address is odd, it is omitted. (like the address 9, between the `CHAR` and the `INT` in the picture above).  
 
 # Settings for the SPS (S7 1200 and S7 1500 only)
-If you use a S7 1200 or S7 1500 SPS, make sure that the Protection of the SPS is set to `full access` in the SPS-settings and that `Permit access with PUT/GET communication from remote partner` is checked.
+If you use a S7 1200 or S7 1500 SPS, make sure that the `Protection` of the SPS is set to `full access` in the SPS-settings and that `Permit access with PUT/GET communication from remote partner` is checked.
 ![Screenshot of the settings of an example db in the TIA portal](https://github.com/floppyMike/SPS-Communication/blob/master/files-for-the-wiki/plc-settings.png)  
 
 # Starting the Interface
