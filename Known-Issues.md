@@ -1,9 +1,15 @@
-# g++ version not 8.3.0 or higher
-1. Check if your distro is up to date.
+# The project doesn't compile.
+* Check if you installed [libnodave](https://sourceforge.net/projects/libnodave/files/libnodave/libnodave-0.8.5.1/).
+* Check if your distro is up to date.
 ```
 sudo apt update && sudo apt upgrade
 ```
-2. If the above doesn't work then you should upgrade the distro. In Debian this can be achieved by changing the apt source in `/etc/apt/sources.list.d` to include the Debian Buster release. Then you should run the above again.
+* Check if your compiler is capable of compiling C++17 code.
+   * g++
+      * The version must be above or equal 7.1 `g++ --version`
+   * clang
+      * The version must be above 5.0 `clang --version`
+   * **If the above doesn't work then you should upgrade the distro. Either by `sudo apt dist-upgrade` or by changing the apt source in `/etc/apt/sources.list.d` to include the Debian Buster release.**
 
 # How do I install [libnodave](https://sourceforge.net/projects/libnodave/files/libnodave/libnodave-0.8.5.1/)?
 1. Download `libnodave-0.8.5.1` and extract.
