@@ -1,1 +1,2 @@
+If you're having issues please check the [Known Issues](https://github.com/floppyMike/SPS-Communication/wiki/Known-Issues) page before posting a [Issue](https://github.com/floppyMike/SPS-Communication/issues).
 This project relies on a [ProjectSpyder](https://github.com/wssct20/ProjectSpyder) server.
